@@ -1,0 +1,119 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Malware specific
+*.exe
+*.dll
+*.sys
+*.scr
+*.bat
+*.vbs
+*.js
+*.hta
+*.ps1
+*.reg
+*.inf
+*.msi
+*.cab
+*.ocx
+*.drv
+*.bin
+*.dat
+*.tmp
+*.log
+
+# Build artifacts
+build/
+dist/
+*.pyd
+*.so
+*.dylib
+
+# Virtual environments
+venv/
+env/
+virtualenv/
+.venv/
+venv.bak/
+env.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.tmp
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.dump
+
+# Malware analysis files
+malware_analysis/
+*.pcap
+*.cap
+*.dmp
+*.mem
+*.raw
+
+# Configuration files
+config.json
+settings.ini
+*.cfg
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Windows specific
+Thumbs.db
+Desktop.ini
+*.chk
+*.bak
+*.backup
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+VolumeIcon.icns
+._*
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# Development files
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+@docs
